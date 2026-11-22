@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-core Component Wiki
+# SigmaOS-core Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-core provides Provides SigmaOS-core support for the SigmaOS operating system for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-core provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-core Abstraction
-- Fail-Fast on SigmaOS-core Initialization Errors
-- Deterministic SigmaOS-core Setup
-- Clear Abstraction Over SigmaOS-core APIs
-- Composition over Inheritance for SigmaOS-core extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-core Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-core Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-core Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-core APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-core extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-core follows a SigmaOS-core pattern:
+SigmaOS-core follows a SigmaOS-core pattern:
 - **SigmaOS-core Core**: Provides SigmaOS-core support, SigmaOS-core management, and SigmaOS-core tracking
 - **Management**: Supports SigmaOS-core management, SigmaOS-core configuration, and SigmaOS-core lifecycle
 - **Tracking**: Supports SigmaOS-core status, SigmaOS-core tracking, and SigmaOS-core lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-core follows a SigmaOS-core pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-core by given configuration
--  - Register a SigmaOS-core by given name
--  - Get SigmaOS-core status and SigmaOS-core availability
--  - Track SigmaOS-core management and SigmaOS-core tracking
+- Manage a SigmaOS-core by given configuration
+- Register a SigmaOS-core by given name
+- Get SigmaOS-core status and SigmaOS-core availability
+- Track SigmaOS-core management and SigmaOS-core tracking
 - Error types for SigmaOS-core failure scenarios or unsupported SigmaOS-core types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-core init, SigmaOS-core management)
 3. **Assert**: Verify the expected SigmaOS-core results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-core initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-core failure scenarios
 - Unit tests provided for SigmaOS-core management and configuration
