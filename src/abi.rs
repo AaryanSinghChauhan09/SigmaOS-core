@@ -43,18 +43,12 @@ impl AbiRegistry {
     }
 
     fn register_core_contracts(&mut self) {
-        self.contracts.insert(
-            "sigmaos.kernel.syscall.v1".to_string(),
-            AbiVersion::CURRENT,
-        );
-        self.contracts.insert(
-            "sigmaos.kernel.ipc.v1".to_string(),
-            AbiVersion::CURRENT,
-        );
-        self.contracts.insert(
-            "sigmaos.base.init.v1".to_string(),
-            AbiVersion::CURRENT,
-        );
+        self.contracts
+            .insert("sigmaos.kernel.syscall.v1".to_string(), AbiVersion::CURRENT);
+        self.contracts
+            .insert("sigmaos.kernel.ipc.v1".to_string(), AbiVersion::CURRENT);
+        self.contracts
+            .insert("sigmaos.base.init.v1".to_string(), AbiVersion::CURRENT);
     }
 
     pub fn verify_contract(&self, name: &str, required: &AbiVersion) -> Result<()> {
@@ -91,7 +85,11 @@ mod tests {
         };
 
         // Act & Assert
-        assert!(registry.verify_contract("sigmaos.kernel.syscall.v1", &target).is_ok());
-        assert!(registry.verify_contract("sigmaos.unknown.contract", &target).is_err());
+        assert!(registry
+            .verify_contract("sigmaos.kernel.syscall.v1", &target)
+            .is_ok());
+        assert!(registry
+            .verify_contract("sigmaos.unknown.contract", &target)
+            .is_err());
     }
 }

@@ -62,8 +62,9 @@ impl Config {
 
     pub fn to_file<P: AsRef<Path>>(&self, path: P) -> Result<()> {
         self.validate()?;
-        let content = toml::to_string(self)
-            .map_err(|e| ComponentError::ConfigError(format!("Failed to serialize config: {}", e)))?;
+        let content = toml::to_string(self).map_err(|e| {
+            ComponentError::ConfigError(format!("Failed to serialize config: {}", e))
+        })?;
         fs::write(path, content)
             .map_err(|e| ComponentError::ConfigError(format!("Failed to write file: {}", e)))?;
         Ok(())
