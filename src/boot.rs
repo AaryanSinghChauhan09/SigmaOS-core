@@ -78,7 +78,7 @@ impl BootManager {
     }
 
     pub fn boot_all(&mut self) -> Result<()> {
-        while let Some(_) = self.execute_next_stage()? {}
+        while self.execute_next_stage()?.is_some() {}
         if self.state != BootState::Ready {
             return Err(ComponentError::BootError(
                 "Boot sequence did not complete successfully".to_string(),

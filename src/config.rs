@@ -90,8 +90,10 @@ mod tests {
     #[test]
     fn test_config_validation_failure_aaa() {
         // Arrange
-        let mut config = Config::default();
-        config.init_target = String::new();
+        let config = Config {
+            init_target: String::new(),
+            ..Default::default()
+        };
 
         // Act
         let result = config.validate();
