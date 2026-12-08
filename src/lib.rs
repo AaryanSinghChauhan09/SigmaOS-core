@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-core - Core infrastructure for SigmaOS
 //!
 //! Provides boot coordination, kernel boundary contracts, ABI verification,
