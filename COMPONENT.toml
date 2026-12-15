@@ -1,8 +1,20 @@
+[component]
 name = "SigmaOS-core"
-schema_version = 1
-responsibility = "boot, kernel boundary, init, ABI contracts, and base system"
-integration_repository = "https://github.com/AaryanSinghChauhan09/SigmaOS"
-canonical_branch = "main"
+tier = 1
 stability = "beta"
-status = "Implemented"
+language = "rust"
 license = "GPL-3.0-or-later"
+description = "Boot, kernel boundary, init, ABI contracts, and base system"
+upstream = []
+schema_version = 1
+canonical_branch = "main"
+integration_repository = "https://github.com/AaryanSinghChauhan09/SigmaOS"
+
+[contract]
+provides = ["core_platform"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
