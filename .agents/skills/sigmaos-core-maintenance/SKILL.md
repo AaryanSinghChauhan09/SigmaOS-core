@@ -1,6 +1,6 @@
 ---
 name: sigmaos-core-maintenance
-description: Maintain SigmaOS-core (system): Boot, kernel boundary, init, ABI contracts, and base system
+description: "Maintain SigmaOS-core (system): Boot, kernel boundary, init, ABI contracts, and base system"
 ---
 
 # SigmaOS-core Maintenance & Parity Skill
