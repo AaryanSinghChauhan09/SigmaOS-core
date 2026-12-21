@@ -4,7 +4,7 @@ Boot, kernel boundary, init, ABI contracts, and base system
 
 ## Overview
 
-`SigmaOS-core` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-core` — Boot, kernel boundary, init, ABI contracts, and base system. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
