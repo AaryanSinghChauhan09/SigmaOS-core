@@ -4,7 +4,7 @@ Boot, kernel boundary, init, ABI contracts, and base system
 
 ## Component contract
 
-- **Provides:** core_platform
+- **Provides:** `core_platform`
 - **Maturity:** Implemented
 - **Language:** rust
 
